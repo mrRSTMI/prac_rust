@@ -15,9 +15,24 @@ fn main(){
 }
 
 fn ownership_and_brow(){
+
     let name = String::from("Ali");
     println!("name ownership: {}",name);
+
     // for moving ownershiping in rust :
-    let name2 = name;  
+    let mut name2 = name;  
     println!("name 2 meved ownership: {}", name2);
+
+
+
+    // brow --immutable brow
+    let name3_ref = &name2;
+    println!("name3_ref: {}", name3_ref);
+
+    // brow --mut brow
+
+    let name3_ref_mu = &mut name2;
+    name3_ref_mu.push_str(" i love you my dear !!!");
+    println!("name3_ref_mu: {}", name3_ref_mu);
+
 }
