@@ -11,7 +11,8 @@ fn main(){
 
     // let st2_moved = st2;
     // println!("st2_moved: {}", st2_moved);
-    ownership_and_brow();
+    // ownership_and_brow();
+    lifetime_ref();
 }
 
 fn ownership_and_brow(){
@@ -35,4 +36,30 @@ fn ownership_and_brow(){
     name3_ref_mu.push_str(" i love you my dear !!!");
     println!("name3_ref_mu: {}", name3_ref_mu);
 
+}
+
+
+fn lifetime_ref(){
+    println!("--------------------------------------");
+    println!("--------- lifetime_ref ---------");
+    println!("---------------------------------------");
+
+    // let name = String::from("Ali");
+    // let name_ref = &name;
+    // println!("name ref: {}", name_ref);
+
+    // println!("---------------------------------------");
+    // let name_ref;
+    {
+        // let name = String::from("ALI");
+        // name_ref = &name;
+    }
+    // println!("name ref: {}",name_ref)
+
+}
+
+fn life_annotation(){
+    fn ex<'a>(x:&'a str){
+        println!("{}",x)
+    }
 }
